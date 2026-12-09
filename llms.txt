@@ -22,7 +22,6 @@
 - [Inicio](https://landing.emprendeiae.com/)
 - [NAVES Argentina](https://landing.emprendeiae.com/naves)
 - [WISE Latin America](https://landing.emprendeiae.com/wise)
-- [Startups](https://landing.emprendeiae.com/startups): historias y entrevistas.
 - [Mentores y Jurados](https://landing.emprendeiae.com/mentores-y-jurados): nuestra red.
 - [Postulá tu proyecto](https://landing.emprendeiae.com/postula)
 - [Newsletter](https://landing.emprendeiae.com/newsletter)

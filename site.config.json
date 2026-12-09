@@ -36,7 +36,8 @@
     "screenshots"
   ],
   "noIndex": [
-    "emails/"
+    "emails/",
+    "startups/"
   ],
   "robotsDisallow": [
     "/api/",

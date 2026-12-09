@@ -5,19 +5,29 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/institucion",
+      "source": "/startups",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/startups/:path*",
       "destination": "/",
       "permanent": false
     },
     {
       "source": "/historias",
-      "destination": "/startups",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/entrevistas",
-      "destination": "/startups",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/institucion",
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/:alias(login|sign_in|ingresar)",
