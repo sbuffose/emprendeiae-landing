@@ -1,0 +1,45 @@
+{
+  "_doc": "Dominios por entorno. SITE_ENV=demo|prod (default demo). Override puntual por env: LANDING_URL, APP_URL, SCHOOL_URL, MATCH_URL (ej. si School/Match pasan a vivir dentro de la app: SCHOOL_URL=https://app.emprendeiae.com/school). Ver CUTOVER.md en la landing.",
+  "envs": {
+    "demo": {
+      "LANDING": "https://landing.emprendeiae.com",
+      "APP": "https://www.emprendeiae.com",
+      "SCHOOL": "https://emprendeiae-school.vercel.app",
+      "MATCH": "https://emprendeiae-match.vercel.app"
+    },
+    "prod": {
+      "LANDING": "https://emprendeiae.com",
+      "APP": "https://app.emprendeiae.com",
+      "SCHOOL": "https://school.emprendeiae.com",
+      "MATCH": "https://match.emprendeiae.com"
+    },
+    "prod_in_app": {
+      "LANDING": "https://emprendeiae.com",
+      "APP": "https://app.emprendeiae.com",
+      "SCHOOL": "https://app.emprendeiae.com/school",
+      "MATCH": "https://app.emprendeiae.com/match"
+    }
+  },
+  "aliases": {
+    "https://emprendeiae.com.ar": "LANDING",
+    "https://www.emprendeiae.com.ar": "LANDING",
+    "https://app.emprendeiae.com.ar": "APP",
+    "https://school.emprendeiae.com.ar": "SCHOOL",
+    "https://match.emprendeiae.com.ar": "MATCH",
+    "https://emprendeiae-landing-concept.vercel.app": "LANDING",
+    "https://landing.emprendeiae.com.ar": "LANDING"
+  },
+  "self": "LANDING",
+  "skipDirs": [
+    "parts",
+    "logos-raw",
+    "screenshots"
+  ],
+  "noIndex": [
+    "emails/"
+  ],
+  "robotsDisallow": [
+    "/api/",
+    "/emails/"
+  ]
+}

@@ -1,0 +1,27 @@
+.nlm{position:fixed;inset:0;z-index:210;display:grid;place-items:center;padding:20px;visibility:hidden;pointer-events:none}
+.nlm.open{visibility:visible;pointer-events:auto}
+.nlm-bg{position:absolute;inset:0;background:#141873b3;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .35s var(--ease)}
+.nlm.open .nlm-bg{opacity:1}
+.nlm-card{position:relative;width:min(560px,100%);max-height:calc(100svh - 40px);overflow:auto;background:var(--azul);color:#fff;border-radius:32px;padding:44px 40px 36px;isolation:isolate;box-shadow:0 40px 80px -30px #0a0d5acc;opacity:0;transform:translateY(18px) scale(.98);transition:opacity .4s var(--ease),transform .5s var(--ease)}
+.nlm.open .nlm-card{opacity:1;transform:none}
+.nlm-card::before{content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(50% 60% at 90% 0,#4A3AE0 0,transparent 70%),radial-gradient(40% 50% at 0 100%,#3EC5FF40 0,transparent 70%)}
+.nlm-dots{position:absolute;right:76px;top:22px;width:120px;height:90px;z-index:-1;pointer-events:none}
+.nlm-dots span{position:absolute;border-radius:50%;animation:float 6s var(--ease) infinite}
+.nlm-x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font:400 22px/1 var(--sans);cursor:pointer;z-index:2;transition:transform .3s var(--ease),background .2s}
+.nlm-x:hover{transform:rotate(90deg);background:#ffffff33}
+.nlm-x:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
+.nlm .eyebrow{color:#ffffffb3}
+.nlm h2{margin-top:14px;font:400 clamp(34px,4vw,44px)/1.02 var(--serif);letter-spacing:-.02em;max-width:12ch}
+.nlm h2 b{font-weight:400;color:var(--verde)}
+.nlm-p{margin-top:12px;font:400 16px/1.5 var(--sans);color:#ffffffd0}
+.nlm .nl-form,.nlm .nl-done{margin-top:24px}
+.nlm .nl-done .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.nlm .nl-sub{margin-top:12px;font:400 15px/1.5 var(--sans);color:#ffffffd0}
+html.nlm-lock,html.nlm-lock body{overflow:hidden}
+@media (max-width:620px){
+  .nlm{padding:0;place-items:end stretch}
+  .nlm-card{width:100%;border-radius:28px 28px 0 0;padding:34px 22px calc(26px + env(safe-area-inset-bottom));max-height:92svh;transform:translateY(40px)}
+  .nlm-dots{display:none}
+  .nlm h2{font-size:34px}
+}
+@media (prefers-reduced-motion:reduce){.nlm-card,.nlm-bg{transition:none}.nlm-dots span{animation:none}}

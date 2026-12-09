@@ -1,0 +1,264 @@
+{
+  "siteName": "EmprendeIAE",
+  "icons": [
+    "<link rel=\"icon\" href=\"/favicon.ico\" sizes=\"32x32\">",
+    "<link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">",
+    "<link rel=\"manifest\" href=\"/site.webmanifest\">",
+    "<meta name=\"theme-color\" content=\"#1E22AA\">"
+  ],
+  "default": {
+    "image": "/og/home.png"
+  },
+  "pages": {
+    "/": {
+      "title": "EmprendeIAE · Centro de Entrepreneurship del IAE",
+      "ogTitle": "Somos EmprendeIAE",
+      "description": "Somos el Centro de Entrepreneurship del IAE Business School, Universidad Austral. Formación, mentoría, concursos y red para emprender.",
+      "image": "/og/home.png",
+      "imageAlt": "EmprendeIAE, Centro de Entrepreneurship del IAE Business School"
+    },
+    "/startups": {
+      "title": "Startups · EmprendeIAE",
+      "ogTitle": "Startups de EmprendeIAE",
+      "description": "Historias y entrevistas de startups de nuestra red. Y nuestra Startup School.",
+      "image": "/og/startups.png",
+      "crumbs": [
+        [
+          "Startups",
+          "/startups"
+        ]
+      ],
+      "pageType": "CollectionPage"
+    },
+    "/mentores-y-jurados": {
+      "title": "Mentores y Jurados · EmprendeIAE",
+      "ogTitle": "Nuestros mentores y jurados",
+      "description": "Conocé a quienes acompañan y evalúan cada proyecto de EmprendeIAE.",
+      "image": "/og/mentores-y-jurados.png",
+      "crumbs": [
+        [
+          "Mentores y Jurados",
+          "/mentores-y-jurados"
+        ]
+      ],
+      "pageType": "CollectionPage"
+    },
+    "/newsletter": {
+      "title": "Newsletter · EmprendeIAE",
+      "ogTitle": "Sumate a nuestro newsletter",
+      "description": "Te contamos convocatorias, concursos y novedades de EmprendeIAE.",
+      "image": "/og/newsletter.png",
+      "crumbs": [
+        [
+          "Newsletter",
+          "/newsletter"
+        ]
+      ]
+    },
+    "/postula": {
+      "title": "Postulá tu proyecto · EmprendeIAE",
+      "ogTitle": "Postulá tu proyecto",
+      "description": "Sumá tu idea, startup o pyme a nuestros programas.",
+      "image": "/og/postula.png",
+      "crumbs": [
+        [
+          "Postulá tu proyecto",
+          "/postula"
+        ]
+      ]
+    },
+    "/silvia-torres-carbonell": {
+      "title": "Silvia Torres Carbonell · EmprendeIAE",
+      "ogTitle": "Silvia Torres Carbonell",
+      "description": "Fundadora de nuestro Centro de Entrepreneurship en 1999 y de NAVES. Presidente Emérita.",
+      "type": "profile",
+      "pageType": "ProfilePage",
+      "image": "/og/silvia-torres-carbonell.png",
+      "crumbs": [
+        [
+          "Silvia Torres Carbonell",
+          "/silvia-torres-carbonell"
+        ]
+      ],
+      "about": {
+        "@id": "{LANDING}/silvia-torres-carbonell#person"
+      },
+      "person": {
+        "@type": "Person",
+        "@id": "{LANDING}/silvia-torres-carbonell#person",
+        "name": "Silvia Torres Carbonell",
+        "jobTitle": "Presidente Emérita del Centro de Entrepreneurship",
+        "worksFor": {
+          "@id": "{LANDING}/#org"
+        },
+        "url": "{LANDING}/silvia-torres-carbonell",
+        "image": "{LANDING}/assets/silvia/silvia-feria.jpg",
+        "sameAs": [
+          "https://linkedin.com/in/silvia-torres-carbonell-021390"
+        ]
+      }
+    },
+    "/fausto-garcia": {
+      "title": "Fausto García · EmprendeIAE",
+      "ogTitle": "Fausto García",
+      "description": "Director de nuestro Centro de Entrepreneurship desde 2025. Profesor titular del IAE. Ph.D. Politecnico di Milano.",
+      "type": "profile",
+      "pageType": "ProfilePage",
+      "image": "/og/fausto-garcia.png",
+      "crumbs": [
+        [
+          "Fausto García",
+          "/fausto-garcia"
+        ]
+      ],
+      "about": {
+        "@id": "{LANDING}/fausto-garcia#person"
+      },
+      "person": {
+        "@type": "Person",
+        "@id": "{LANDING}/fausto-garcia#person",
+        "name": "Fausto García",
+        "jobTitle": "Director del Centro de Entrepreneurship",
+        "worksFor": {
+          "@id": "{LANDING}/#org"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Politecnico di Milano"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad de Buenos Aires"
+          }
+        ],
+        "url": "{LANDING}/fausto-garcia",
+        "image": "{LANDING}/assets/fausto-garcia.jpg",
+        "sameAs": [
+          "https://www.iae.edu.ar/profesores/fausto-garcia/",
+          "https://www.faustogarcia.com/"
+        ]
+      }
+    },
+    "/naves": {
+      "title": "NAVES Argentina · EmprendeIAE",
+      "ogTitle": "NAVES Argentina",
+      "description": "Formación, concurso y mentoría para ideas, startups y pymes de todo el país. Con Banco Macro, desde 2015.",
+      "crumbs": [
+        [
+          "NAVES Argentina",
+          "/naves"
+        ]
+      ]
+    },
+    "/wise": {
+      "title": "WISE Latin America · EmprendeIAE",
+      "ogTitle": "WISE Latin America",
+      "description": "Women in STEM Entrepreneurship: formación para emprendedoras de base científica y tecnológica de Latinoamérica y el Caribe. Impulsado por BID Lab.",
+      "crumbs": [
+        [
+          "WISE Latin America",
+          "/wise"
+        ]
+      ]
+    }
+  },
+  "graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": "{LANDING}/#org",
+      "name": "EmprendeIAE",
+      "alternateName": "Centro de Entrepreneurship del IAE Business School",
+      "url": "{LANDING}/",
+      "logo": "{LANDING}/assets/logo-emprende-iae.png",
+      "foundingDate": "1999",
+      "founder": {
+        "@id": "{LANDING}/silvia-torres-carbonell#person",
+        "@type": "Person",
+        "name": "Silvia Torres Carbonell"
+      },
+      "parentOrganization": {
+        "@type": "EducationalOrganization",
+        "name": "IAE Business School",
+        "url": "https://www.iae.edu.ar/",
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Austral",
+          "url": "https://www.austral.edu.ar/"
+        }
+      },
+      "areaServed": "AR",
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{LANDING}/#website",
+      "url": "{LANDING}/",
+      "name": "EmprendeIAE",
+      "inLanguage": "es-AR",
+      "publisher": {
+        "@id": "{LANDING}/#org"
+      }
+    }
+  ],
+  "manifest": {
+    "name": "EmprendeIAE",
+    "short_name": "EmprendeIAE",
+    "lang": "es-AR",
+    "start_url": "/",
+    "display": "browser",
+    "background_color": "#F7F6F2",
+    "theme_color": "#1E22AA",
+    "icons": [
+      {
+        "src": "/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  },
+  "llms": [
+    "# EmprendeIAE",
+    "",
+    "> Somos el Centro de Entrepreneurship de IAE Business School, la escuela de negocios de la Universidad Austral (Argentina). Nacimos en 1999. Acompañamos a emprendedores de todo el país con formación, mentoría, concursos y red.",
+    "",
+    "## Qué hacemos",
+    "- Formación: NAVES Argentina (con Banco Macro) y WISE Latin America (impulsado por BID Lab).",
+    "- Investigación: GEM y GUESSS, medimos el emprendimiento argentino.",
+    "- Innovación abierta: desafíos reales de empresas e instituciones, resueltos con talento emprendedor.",
+    "- Red: mentores, jurados, inversores y alumni de todo el país.",
+    "",
+    "## Datos (fuente: {LANDING}/)",
+    "- 1999: nace el Centro.",
+    "- +15.900 emprendedores formados en NAVES desde 2015.",
+    "- +2.000 proyectos por año.",
+    "- +19.000 alumni IAE en +55 países.",
+    "",
+    "## Personas",
+    "- Silvia Torres Carbonell: fundadora del Centro (1999) y de NAVES. Presidente Emérita. {LANDING}/silvia-torres-carbonell",
+    "- Fausto García: director del Centro desde 2025. Profesor titular del IAE. {LANDING}/fausto-garcia",
+    "",
+    "## Páginas",
+    "- [Inicio]({LANDING}/)",
+    "- [NAVES Argentina]({LANDING}/naves)",
+    "- [WISE Latin America]({LANDING}/wise)",
+    "- [Startups]({LANDING}/startups): historias y entrevistas.",
+    "- [Mentores y Jurados]({LANDING}/mentores-y-jurados): nuestra red.",
+    "- [Postulá tu proyecto]({LANDING}/postula)",
+    "- [Newsletter]({LANDING}/newsletter)",
+    "",
+    "## Plataformas",
+    "- [Startup School]({SCHOOL}): de la idea a la primera ronda.",
+    "- [Match]({MATCH}): encontrá socio o equipo.",
+    "- [Plataforma de postulación y cursos]({APP})",
+    "",
+    "## Institución madre",
+    "- IAE Business School: https://www.iae.edu.ar/",
+    "- Universidad Austral: https://www.austral.edu.ar/"
+  ]
+}

@@ -1,0 +1,28 @@
+/* Tema nuevo (brief 13 nov 2026): paleta de la plataforma + Gotham.
+   Se carga DESPUÉS de site.css. Hoy lo usan /naves, /wise, /startups y /mentores-y-jurados; la Home trae los mismos tokens en su <style>.
+   Para llevar el resto del sitio al tema nuevo, sumar este archivo (y la fuente) en cada página. */
+:root{
+  --azul:#1E22AA; --azul-d:#141873; --indigo:#4949D8; --verde:#6DE300; --niebla:#EEF0FF;
+  --paper:#F8F9FB; --ink:#171D2E; --muted:#5B6478; --line:#DDE1E8;
+  --coral:#6938C5; --sol:#A5EA82; --cielo:#858BFA; --rosa:#BBA5FF; --menta:#C9CEFF;
+  --serif:'Gotham','Gotham SSm A','Gotham SSm B','Montserrat',system-ui,sans-serif; --sans:'Gotham','Gotham SSm A','Gotham SSm B','Montserrat',system-ui,sans-serif;
+}
+nav.top.scrolled{background:#f8f9fbe6}
+.ix-cover::before{background:radial-gradient(40% 50% at 82% 18%,#4949D8 0,transparent 60%),radial-gradient(35% 45% at 12% 90%,#858BFA55 0,transparent 60%),radial-gradient(30% 40% at 95% 95%,#6DE30033 0,transparent 60%)}
+.pg-cover h1{max-width:16ch}
+.pg-cover h1 small{display:block;margin-top:14px;font:500 clamp(15px,1.4vw,19px)/1.3 var(--sans);letter-spacing:0;color:#ffffffd0}
+.pg-cover .ix-stats{grid-template-columns:repeat(2,minmax(0,300px))}
+.pg-cover .ix-stat small{max-height:none;opacity:1;margin-top:6px}
+.pg-cover .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(22px,4svh,36px)}
+.pg-cover .pill{border:0;cursor:pointer}
+.pg-cover .pill.lime{background:var(--verde);color:var(--azul-d)}
+.pg-partner{display:inline-flex;align-items:center;gap:12px}
+.pg-partner img{height:22px;width:auto;filter:brightness(0) invert(1)}
+footer .f-mail{color:var(--ink);font-weight:500}
+@media (max-width:520px){.pg-cover .ix-stats{grid-template-columns:1fr}}
+.pg-cover .ix-stat b{font-size:clamp(24px,2.6vw,36px)}
+/* Degradés que site.css / contact.css / nlmodal.css / startups.css traen con el violeta y el celeste viejos fijos */
+.pbar{background:#171d2e1a}
+.sx-school::before{background:radial-gradient(40% 40% at 90% 5%,#4949D8 0,transparent 60%),radial-gradient(35% 35% at 0% 100%,#858BFA44 0,transparent 60%)}
+.cm-side::before{background:radial-gradient(45% 45% at 85% 10%,#4949D8 0,transparent 60%),radial-gradient(40% 40% at 0% 100%,#858BFA55 0,transparent 60%)}
+.nlm-card::before{background:radial-gradient(50% 60% at 90% 0,#4949D8 0,transparent 70%),radial-gradient(40% 50% at 0 100%,#858BFA40 0,transparent 70%)}

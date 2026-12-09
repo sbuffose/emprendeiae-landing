@@ -1,0 +1,37 @@
+# EmprendeIAE
+
+> Somos el Centro de Entrepreneurship de IAE Business School, la escuela de negocios de la Universidad Austral (Argentina). Nacimos en 1999. Acompañamos a emprendedores de todo el país con formación, mentoría, concursos y red.
+
+## Qué hacemos
+- Formación: NAVES Argentina (con Banco Macro) y WISE Latin America (impulsado por BID Lab).
+- Investigación: GEM y GUESSS, medimos el emprendimiento argentino.
+- Innovación abierta: desafíos reales de empresas e instituciones, resueltos con talento emprendedor.
+- Red: mentores, jurados, inversores y alumni de todo el país.
+
+## Datos (fuente: https://landing.emprendeiae.com/)
+- 1999: nace el Centro.
+- +15.900 emprendedores formados en NAVES desde 2015.
+- +2.000 proyectos por año.
+- +19.000 alumni IAE en +55 países.
+
+## Personas
+- Silvia Torres Carbonell: fundadora del Centro (1999) y de NAVES. Presidente Emérita. https://landing.emprendeiae.com/silvia-torres-carbonell
+- Fausto García: director del Centro desde 2025. Profesor titular del IAE. https://landing.emprendeiae.com/fausto-garcia
+
+## Páginas
+- [Inicio](https://landing.emprendeiae.com/)
+- [NAVES Argentina](https://landing.emprendeiae.com/naves)
+- [WISE Latin America](https://landing.emprendeiae.com/wise)
+- [Startups](https://landing.emprendeiae.com/startups): historias y entrevistas.
+- [Mentores y Jurados](https://landing.emprendeiae.com/mentores-y-jurados): nuestra red.
+- [Postulá tu proyecto](https://landing.emprendeiae.com/postula)
+- [Newsletter](https://landing.emprendeiae.com/newsletter)
+
+## Plataformas
+- [Startup School](https://emprendeiae-school.vercel.app): de la idea a la primera ronda.
+- [Match](https://emprendeiae-match.vercel.app): encontrá socio o equipo.
+- [Plataforma de postulación y cursos](https://www.emprendeiae.com)
+
+## Institución madre
+- IAE Business School: https://www.iae.edu.ar/
+- Universidad Austral: https://www.austral.edu.ar/

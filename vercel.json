@@ -1,0 +1,130 @@
+{
+  "buildCommand": "node scripts/site-env.mjs",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/institucion",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/historias",
+      "destination": "/startups",
+      "permanent": true
+    },
+    {
+      "source": "/entrevistas",
+      "destination": "/startups",
+      "permanent": true
+    },
+    {
+      "source": "/:alias(login|sign_in|ingresar)",
+      "has": [
+        {
+          "type": "host",
+          "value": "emprendeiae.com"
+        }
+      ],
+      "destination": "https://app.emprendeiae.com/users/sign_in",
+      "statusCode": 301
+    },
+    {
+      "source": "/:first((?!(?:startups|mentores\\-y\\-jurados|institucion|naves|wise|newsletter|postula|silvia\\-torres\\-carbonell|fausto\\-garcia|historias|entrevistas|assets|api|emails|og|404|index|\\.well\\-known|robots\\.txt|sitemap\\.xml|llms\\.txt|favicon\\.ico|favicon\\.svg|favicon\\-32\\.png|apple\\-touch\\-icon\\.png|icon\\-192\\.png|icon\\-512\\.png|site\\.webmanifest)(?:/|$))[^/]+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "emprendeiae.com"
+        }
+      ],
+      "destination": "https://app.emprendeiae.com/:first",
+      "statusCode": 308
+    },
+    {
+      "source": "/:first((?!(?:startups|mentores\\-y\\-jurados|institucion|naves|wise|newsletter|postula|silvia\\-torres\\-carbonell|fausto\\-garcia|historias|entrevistas|assets|api|emails|og|404|index|\\.well\\-known|robots\\.txt|sitemap\\.xml|llms\\.txt|favicon\\.ico|favicon\\.svg|favicon\\-32\\.png|apple\\-touch\\-icon\\.png|icon\\-192\\.png|icon\\-512\\.png|site\\.webmanifest)(?:/|$))[^/]+)/:rest*",
+      "has": [
+        {
+          "type": "host",
+          "value": "emprendeiae.com"
+        }
+      ],
+      "destination": "https://app.emprendeiae.com/:first/:rest*",
+      "statusCode": 308
+    },
+    {
+      "source": "/:alias(login|sign_in|ingresar)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.emprendeiae.com"
+        }
+      ],
+      "destination": "https://app.emprendeiae.com/users/sign_in",
+      "statusCode": 301
+    },
+    {
+      "source": "/:first((?!(?:startups|mentores\\-y\\-jurados|institucion|naves|wise|newsletter|postula|silvia\\-torres\\-carbonell|fausto\\-garcia|historias|entrevistas|assets|api|emails|og|404|index|\\.well\\-known|robots\\.txt|sitemap\\.xml|llms\\.txt|favicon\\.ico|favicon\\.svg|favicon\\-32\\.png|apple\\-touch\\-icon\\.png|icon\\-192\\.png|icon\\-512\\.png|site\\.webmanifest)(?:/|$))[^/]+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.emprendeiae.com"
+        }
+      ],
+      "destination": "https://app.emprendeiae.com/:first",
+      "statusCode": 308
+    },
+    {
+      "source": "/:first((?!(?:startups|mentores\\-y\\-jurados|institucion|naves|wise|newsletter|postula|silvia\\-torres\\-carbonell|fausto\\-garcia|historias|entrevistas|assets|api|emails|og|404|index|\\.well\\-known|robots\\.txt|sitemap\\.xml|llms\\.txt|favicon\\.ico|favicon\\.svg|favicon\\-32\\.png|apple\\-touch\\-icon\\.png|icon\\-192\\.png|icon\\-512\\.png|site\\.webmanifest)(?:/|$))[^/]+)/:rest*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.emprendeiae.com"
+        }
+      ],
+      "destination": "https://app.emprendeiae.com/:first/:rest*",
+      "statusCode": 308
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "landing.emprendeiae.com"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "landing.emprendeiae.com.ar"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/og/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ]
+}
