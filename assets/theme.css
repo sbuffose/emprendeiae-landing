@@ -1,5 +1,5 @@
 /* Tema nuevo (brief 13 nov 2026): paleta de la plataforma + Gotham.
-   Se carga DESPUÉS de site.css. Hoy lo usan /naves, /wise, /startups y /mentores-y-jurados; la Home trae los mismos tokens en su <style>.
+   Se carga DESPUÉS de site.css. Hoy lo usan /naves, /wise, /startups, /mentores-y-jurados y /postula; la Home trae los mismos tokens en su <style>.
    Para llevar el resto del sitio al tema nuevo, sumar este archivo (y la fuente) en cada página. */
 :root{
   --azul:#1E22AA; --azul-d:#141873; --indigo:#4949D8; --verde:#6DE300; --niebla:#EEF0FF;
@@ -26,3 +26,4 @@ footer .f-mail{color:var(--ink);font-weight:500}
 .sx-school::before{background:radial-gradient(40% 40% at 90% 5%,#4949D8 0,transparent 60%),radial-gradient(35% 35% at 0% 100%,#858BFA44 0,transparent 60%)}
 .cm-side::before{background:radial-gradient(45% 45% at 85% 10%,#4949D8 0,transparent 60%),radial-gradient(40% 40% at 0% 100%,#858BFA55 0,transparent 60%)}
 .nlm-card::before{background:radial-gradient(50% 60% at 90% 0,#4949D8 0,transparent 70%),radial-gradient(40% 50% at 0 100%,#858BFA40 0,transparent 70%)}
+.sub-card::before{background:radial-gradient(40% 50% at 82% 18%,#4949D8 0,transparent 60%),radial-gradient(35% 45% at 12% 90%,#858BFA55 0,transparent 60%),radial-gradient(30% 40% at 95% 95%,#6DE30033 0,transparent 60%)}
