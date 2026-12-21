@@ -35,3 +35,4 @@ Quienes piden cambios suelen ser del equipo del IAE, no programadores: respondé
 - Imágenes: optimizalas antes de subir (fotos de personas ~400px de ancho, JPG/WebP); no subas originales de varios MB.
 - Mantener el tono y la identidad: tipografía Montserrat, colores de `assets/theme.css`. Textos en castellano rioplatense, con tildes.
 - Todo cambio tiene que verse bien en celular.
+
